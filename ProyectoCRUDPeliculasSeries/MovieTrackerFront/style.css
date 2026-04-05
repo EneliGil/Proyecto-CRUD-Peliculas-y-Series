@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top, #2b0f0f, #120909, #050505);
+    min-height: 100vh;
+    padding: 30px;
+    color: #f5f5f5;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: rgba(15, 15, 15, 0.95);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 0 25px rgba(255, 0, 60, 0.15), 0 15px 35px rgba(0,0,0,0.45);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.7rem;
+    margin-bottom: 10px;
+    color: #ff4040;
+    text-shadow: 0 0 12px rgba(255, 64, 64, 0.35);
+    letter-spacing: 1px;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0 20px;
+    color: #f0f0f0;
+    font-size: 1.8rem;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input, select, button {
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 12px;
+    border: 1px solid #2f2f2f;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+input, select {
+    background-color: #181818;
+    color: #f5f5f5;
+}
+
+    input::placeholder {
+        color: #999;
+    }
+
+    input:focus, select:focus {
+        border-color: #ff4040;
+        box-shadow: 0 0 0 4px rgba(255, 64, 64, 0.12);
+    }
+
+button {
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+    button:hover {
+        transform: translateY(-2px);
+        opacity: 0.97;
+    }
+
+#btnGuardar {
+    background: linear-gradient(135deg, #b31217, #e52d27);
+    color: white;
+    box-shadow: 0 6px 16px rgba(229, 45, 39, 0.25);
+}
+
+    #btnGuardar:hover {
+        box-shadow: 0 10px 20px rgba(229, 45, 39, 0.35);
+    }
+
+#btnCancelar {
+    background: linear-gradient(135deg, #444, #666);
+    color: white;
+}
+
+#listaPeliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: linear-gradient(180deg, #181818, #101010);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-left: 5px solid #ff4040;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 14px 28px rgba(0,0,0,0.45);
+        border-left-color: #ff6b6b;
+    }
+
+    .card h3 {
+        font-size: 1.45rem;
+        margin-bottom: 14px;
+        color: #ffffff;
+    }
+
+    .card p {
+        margin-bottom: 9px;
+        color: #d0d0d0;
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .card strong {
+        color: #ff8a8a;
+    }
+
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.btn-editar,
+.btn-eliminar {
+    flex: 1;
+    padding: 11px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.btn-editar {
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    color: white;
+    box-shadow: 0 6px 16px rgba(74, 0, 224, 0.2);
+}
+
+.btn-eliminar {
+    background: linear-gradient(135deg, #ff416c, #ff1e1e);
+    color: white;
+    box-shadow: 0 6px 16px rgba(255, 30, 30, 0.2);
+}
+
+    .btn-editar:hover,
+    .btn-eliminar:hover {
+        opacity: 1;
+    }
+
+@media (max-width: 600px) {
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 2.1rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎬 MovieTracker</h1>
+
+        <div class="formulario">
+            <input type="hidden" id="id">
+            <input type="text" id="titulo" placeholder="Título">
+            <input type="text" id="genero" placeholder="Género">
+
+            <select id="tipo">
+                <option value="Película">Película</option>
+                <option value="Serie">Serie</option>
+            </select>
+
+            <select id="estado">
+                <option value="Pendiente">Pendiente</option>
+                <option value="Viendo">Viendo</option>
+                <option value="Vista">Vista</option>
+            </select>
+
+            <input type="text" id="plataforma" placeholder="Plataforma">
+
+            <button onclick="guardarPeliculaSerie()" id="btnGuardar">Agregar</button>
+            <button onclick="cancelarEdicion()" id="btnCancelar" style="display: none;">Cancelar</button>
+        </div>
+
+        <h2>Lista de películas y series</h2>
+        <div id="listaPeliculas"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
